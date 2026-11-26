@@ -1,0 +1,1 @@
+{"description":"Prints a one-line fortune-cookie fortune for engineers for make.fun's Fortune Cookie Funnies for Engineers bounty.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"u-eager-stork-81-9647-fortune-cookie-funnies-for-866bde2a","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
